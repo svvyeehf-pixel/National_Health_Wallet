@@ -589,3 +589,8 @@ tbody tr:hover { background: #FAFDFC; }
   color: var(--green-dark);
   border: 1px solid var(--green-border);
 }
+
+/* ===== motion ===== */
+html.no-motion *, html.no-motion *::before, html.no-motion *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+.chat-panel { transition: none; }
+.chat-panel:not(.open) { visibility: hidden; }

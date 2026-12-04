@@ -54,8 +54,8 @@
   --shadow-xs: 0 2px 10px rgba(28, 44, 53, 0.05);
   --shadow-sm: 0 8px 24px rgba(28, 44, 53, 0.08);
 
-  --font-heading: 'Lateef', 'NotoSansArabicLocal', serif;
-  --font-main: 'Lateef', 'NotoSansArabicLocal', serif;
+  --font-heading: 'Cairo', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-main: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif;
   --header-height: 70px;
 }
 
@@ -101,13 +101,13 @@ button, input, select, textarea { font-family: var(--font-main); font-size: 0.95
 .icon { width: 18px; height: 18px; flex-shrink: 0; vertical-align: middle; }
 
 /* ### [القسم 6]: كلاسات خط Lateef بجميع أوزانه (200 - 800) */
-.lateef-extralight { font-family: "Lateef", serif; font-weight: 200; font-style: normal; }
-.lateef-light      { font-family: "Lateef", serif; font-weight: 300; font-style: normal; }
-.lateef-regular    { font-family: "Lateef", serif; font-weight: 400; font-style: normal; }
-.lateef-medium     { font-family: "Lateef", serif; font-weight: 500; font-style: normal; }
-.lateef-semibold   { font-family: "Lateef", serif; font-weight: 600; font-style: normal; }
-.lateef-bold       { font-family: "Lateef", serif; font-weight: 700; font-style: normal; }
-.lateef-extrabold  { font-family: "Lateef", serif; font-weight: 800; font-style: normal; }
+.lateef-extralight { font-family: var(--font-main); font-weight: 200; font-style: normal; }
+.lateef-light      { font-family: var(--font-main); font-weight: 300; font-style: normal; }
+.lateef-regular    { font-family: var(--font-main); font-weight: 400; font-style: normal; }
+.lateef-medium     { font-family: var(--font-main); font-weight: 500; font-style: normal; }
+.lateef-semibold   { font-family: var(--font-main); font-weight: 600; font-style: normal; }
+.lateef-bold       { font-family: var(--font-main); font-weight: 700; font-style: normal; }
+.lateef-extrabold  { font-family: var(--font-main); font-weight: 800; font-style: normal; }
 
 /* ### [تطبيق خط Lateef على كل عناصر الموقع والشات بوت والنوافذ بالكامل] */
 html, body, h1, h2, h3, h4, h5, h6, p, a, span, div, label,
@@ -115,8 +115,9 @@ button, input, select, textarea, table, th, td,
 .chat-panel, .chat-fab, .chat-header-title, .chat-header-sub,
 .chat-msg, .chat-chip, .chat-input-bar input, .sms-banner,
 .side-drawer, .drawer-link, .drawer-pill, .modal-card, .badge, .toast {
-  font-family: "Lateef", "NotoSansArabicLocal", serif !important;
+  font-family: var(--font-main) !important;
 }
+h1, h2, h3, h4, .card-title, .chat-header-title, .btn { font-family: var(--font-heading) !important; }
 h1 { font-weight: 800; }
 h2, h3, .card-title, .chat-header-title { font-weight: 700; }
 .portal-nav a, .tab-btn, .btn, label, th { font-weight: 600; }
